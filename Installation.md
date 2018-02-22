@@ -14,6 +14,8 @@ export OPENCV_INSTALL_DIR=/home/alfredoso/Software/OpenCV2/lib
 ```
 git clone https://github.com/opencv/opencv.git OpenCV2 --depth=1 -b 2.4
 cd OpenCV2
+mkdir build
+cd build
 cmake	-DCMAKE_BUILD_TYPE=Release \
 	-DCMAKE_INSTALL_PREFIX=$OPENCV_INSTALL_DIR \
 	-DBUILD_PNG=OFF \
